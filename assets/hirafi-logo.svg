@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img" aria-labelledby="title">
+  <title id="title">hirafi</title>
+  <rect width="640" height="160" rx="24" fill="#fff"/>
+  <text x="320" y="108" text-anchor="middle"
+        font-family="Inter, Arial, sans-serif" font-size="104"
+        font-weight="800" letter-spacing="-5" fill="#111827">hirafi</text>
+</svg>
